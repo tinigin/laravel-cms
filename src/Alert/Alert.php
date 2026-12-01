@@ -64,7 +64,7 @@ class Alert
      *
      * @return Alert
      */
-    public function message(string $title, string $message = '', Color $level = null): self
+    public function message(string $title, string $message = '', ?Color $level = null): self
     {
         $level = $level ?? Color::INFO();
 

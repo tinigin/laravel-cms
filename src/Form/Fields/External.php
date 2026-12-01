@@ -31,7 +31,7 @@ class External extends Field
         return $this->set('url', $url);
     }
 
-    public function parentId(int $id = null): self
+    public function parentId(?int $id = null): self
     {
         return $this->set('parent_id', $id);
     }

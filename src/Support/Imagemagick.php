@@ -3,6 +3,8 @@
 namespace LaravelCms\Support;
 
 class Imagemagick {
+    public $filepath;
+
     public function __construct($filepath)
     {
         $this->filepath = $filepath;

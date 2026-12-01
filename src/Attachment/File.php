@@ -78,8 +78,8 @@ class File
      */
     public function __construct(
         UploadedFile $file,
-        string $disk = null,
-        string $group = null,
+        ?string $disk = null,
+        ?string $group = null,
         string $rename = 'orig',
         array $thumbnails = [],
         bool|int $trim = false,

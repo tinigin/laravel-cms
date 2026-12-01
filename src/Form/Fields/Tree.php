@@ -74,7 +74,7 @@ class Tree extends Field
         return $this->set('tree', $tree);
     }
 
-    public function exclude(int $id = null): self
+    public function exclude(?int $id = null): self
     {
         return $this->set('exclude', [$id]);
     }

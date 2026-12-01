@@ -117,7 +117,7 @@ class Attachment extends Model
      *
      * @return string|null
      */
-    public function url(string $default = null): ?string
+    public function url(?string $default = null): ?string
     {
         /** @var Filesystem|Cloud $disk */
         $disk = Storage::disk($this->getAttribute('disk'));
@@ -136,7 +136,7 @@ class Attachment extends Model
      *
      * @return string|null
      */
-    public function thumbnailUrl(string $dimension, string $default = null): ?string
+    public function thumbnailUrl(string $dimension, ?string $default = null): ?string
     {
         /** @var Filesystem|Cloud $disk */
         $disk = Storage::disk($this->getAttribute('disk'));

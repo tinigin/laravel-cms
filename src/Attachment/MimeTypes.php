@@ -26,7 +26,7 @@ class MimeTypes
      *
      * @return string|null
      */
-    public function getExtension(string $mimeType, string $default = null): ?string
+    public function getExtension(string $mimeType, ?string $default = null): ?string
     {
         return Arr::first($this->mime->getExtensions($mimeType), null, $default);
     }
@@ -37,17 +37,17 @@ class MimeTypes
      *
      * @return string|null
      */
-    public function getMimeType(string $ext, string $default = null): ?string
+    public function getMimeType(string $ext, ?string $default = null): ?string
     {
         return Arr::first($this->mime->getMimeTypes($ext), null, $default);
     }
 
-    public function guessMimeType(string $path, string $default = null): ?string
+    public function guessMimeType(string $path, ?string $default = null): ?string
     {
         return $this->mime->guessMimeType($path, $default);
     }
 
-    public function guessExtension(string $path, string $default = null)
+    public function guessExtension(string $path, ?string $default = null)
     {
         return $this->mime->guessExtension($path, $default);
     }

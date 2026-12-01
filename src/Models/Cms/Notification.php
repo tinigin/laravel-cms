@@ -45,8 +45,8 @@ class Notification extends BaseModel
     public static function send(
         array|int $to,
         string $message,
-        string $subject = null,
-        int $from = null,
+        ?string $subject = null,
+        ?int $from = null,
         bool$isImportant = false): void
     {
         $notification = new Notification();

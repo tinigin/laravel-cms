@@ -35,6 +35,11 @@ class Generator implements Engine
     protected $path;
 
     /**
+     * @var string|false
+     */
+    public $rename;
+
+    /**
      * Generator constructor.
      *
      * @param UploadedFile $file

@@ -346,19 +346,19 @@ class ImageResize
 
         if( !empty($exact_size) && is_array($exact_size) ) {
             if ($this->getSourceHeight() > $this->getDestWidth()) {
-                $this->dest_y = ($exact_size[1] - $this->getDestHeight()) / 2;
+                $this->dest_y = (int) (($exact_size[1] - $this->getDestHeight()) / 2);
             }
 
             if ($this->getSourceHeight() > $this->getDestHeight()) {
-                $this->dest_x = ($exact_size[0] - $this->getDestWidth()) / 2;
+                $this->dest_x = (int) (($exact_size[0] - $this->getDestWidth()) / 2);
             }
 
             if ($exact_size[0] > $this->getDestWidth()) {
-                $this->dest_x = ($exact_size[0] - $this->getDestWidth()) / 2;
+                $this->dest_x = (int) (($exact_size[0] - $this->getDestWidth()) / 2);
             }
 
             if ($exact_size[1] > $this->getDestHeight()) {
-                $this->dest_y = ($exact_size[1] - $this->getDestHeight()) / 2;
+                $this->dest_y = (int) (($exact_size[1] - $this->getDestHeight()) / 2);
             }
         }
 

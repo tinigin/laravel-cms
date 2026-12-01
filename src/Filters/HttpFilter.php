@@ -42,7 +42,7 @@ class HttpFilter
      *
      * @param Request|null $request
      */
-    public function __construct(Request $request = null)
+    public function __construct(?Request $request = null)
     {
         $this->request = $request ?? request();
 
@@ -241,7 +241,7 @@ class HttpFilter
      *
      * @return bool
      */
-    public function isSort(string $property = null): bool
+    public function isSort(?string $property = null): bool
     {
         if ($property === null) {
             return $this->sorts->isEmpty();

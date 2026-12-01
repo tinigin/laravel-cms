@@ -101,7 +101,7 @@ class Builder
      * @param Fieldable[]     $items
      * @param Repository|null $data
      */
-    public function __construct(iterable $items, Repository $data = null)
+    public function __construct(iterable $items, ?Repository $data = null)
     {
         $this->items = collect($items);
         $this->data = $data ?? new Repository();
@@ -123,7 +123,7 @@ class Builder
      *
      * @return $this
      */
-    public function setLanguage(string $language = null): self
+    public function setLanguage(?string $language = null): self
     {
         $this->language = $language;
 
@@ -140,7 +140,7 @@ class Builder
      *
      * @return $this
      */
-    public function setAction(string $action = null): self
+    public function setAction(?string $action = null): self
     {
         $this->action = $action;
         return $this;
@@ -151,7 +151,7 @@ class Builder
      *
      * @return $this
      */
-    public function setPrefix(string $prefix = null): self
+    public function setPrefix(?string $prefix = null): self
     {
         $this->prefix = $prefix;
 

@@ -57,7 +57,7 @@ class Init
      *
      * @return int
      */
-    public static function maxFileUpload(string $format = null): int
+    public static function maxFileUpload(?string $format = null): int
     {
         $ini = [
             'upload_max_filesize',
