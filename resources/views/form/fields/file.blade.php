@@ -67,7 +67,9 @@
                                                     data-width="{{ $data['w'] }}"
                                                     data-height="{{ $data['h'] }}"
                                                     data-mode="{{ $data['mode'] }}"
-                                                    {{ isset($data['watermark']) ? 'data-watermark=' . ($data['watermark'] === true ? 'true' : $data['watermark']) . '' : '' }}
+                                                    @if (isset($data['watermark']))
+                                                        data-watermark="{{ $data['watermark'] === true ? 'true' : $data['watermark'] }}"
+                                                    @endif
                                                     data-id="{{ $file->getKey() }}"
                                                 >
                                                     <i class="fas fa-crop"></i>
