@@ -478,7 +478,6 @@ class ModuleController extends BaseController
 
         // Files
         if (request()->allFiles()) {
-            $attachments = [];
             foreach (request()->allFiles() as $key => $files) {
                 if ($key == 'thumbnails') {
                     foreach ($files as $attachmentId => $attachmentFiles) {
@@ -507,6 +506,7 @@ class ModuleController extends BaseController
                     if (!$field)
                         continue;
 
+                    $attachments = [];
                     $settings = $field->getSettings();
                     $multiple = $field->get('multiple');
 
